@@ -26,8 +26,8 @@ EPOCHS_RUN = {
 # ---- project details shown in the "About" tab (edit these) ----
 AUTHOR = "Viraj Ajay Mhetar"
 AFFILIATION = "B.Tech Polymer Engineering and Technology, Institute of Chemical Technology (ICT), Mumbai"
-CONTACT_EMAIL = ""   # optional: shown in the About tab if filled in
-REPO_URL = ""        # optional: GitHub repository link
+CONTACT_EMAIL = "virajmhetar2@gmail.com"   # optional: shown in the About tab if filled in
+REPO_URL = "https://github.com/VAMpire29122004/Sem7_ESE_Q2"        # optional: GitHub repository link
 
 LEE_CITATION = (
     "Lee, G.; Jung, J.; Moon, S.; Jung, J.; Jhang, K. Microscopic Image Dataset with Segmentation and "
