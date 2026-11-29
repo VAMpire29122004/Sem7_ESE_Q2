@@ -47,7 +47,7 @@ def load_json(name):
     return json.load(open(path)) if os.path.exists(path) else None
 
 
-def show_file(name, caption, width=None):
+def show_file(name, caption, width='content'):
     path = os.path.join(ART, name)
     if os.path.exists(path):
         st.image(path, caption=caption, width=width)
@@ -148,16 +148,16 @@ with tab_eval:
         st.subheader("Confusion matrices")
         cols = st.columns(2)
         with cols[0]:
-            show_file("confusion_augmented.png", "Augmented", width=320)
+            show_file("confusion_augmented_40e12p.png", "Augmented", width=320)
         with cols[1]:
-            show_file("confusion_baseline.png", "Baseline", width=320)
+            show_file("confusion_baseline_40e12p.png", "Baseline", width=320)
 
         st.subheader("Learning curves")
-        show_file("training_curves.png", "Solid = training, dashed = validation (final run)")
+        show_file("training_curves_40e12p.png", "Solid = training, dashed = validation (final run)")
 
         st.subheader("Correct and incorrect predictions")
-        show_file("examples_augmented.png", "Augmented model")
-        show_file("examples_baseline.png", "Baseline model")
+        show_file("examples_augmented_40e12p.png", "Augmented model")
+        show_file("examples_baseline_40e12p.png", "Baseline model")
 
         r1 = load_json("metrics_30e5p.json")
         if r1 is not None:
