@@ -13,8 +13,8 @@ CLASSES = ["fragment", "fiber"]
 
 # display name -> (model file, key in metrics.json)
 MODELS = {
-    "CNN + augmentation (recommended)": ("cnn_augmented.keras", "augmented"),
-    "CNN baseline": ("cnn_baseline.keras", "baseline"),
+    "CNN + augmentation (recommended)": ("cnn_augmented_40e12p.keras", "augmented"),
+    "CNN baseline": ("cnn_baseline_40e12p.keras", "baseline"),
 }
 
 st.set_page_config(page_title="Microparticle Classifier", page_icon="🔬")
