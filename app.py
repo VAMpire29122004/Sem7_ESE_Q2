@@ -124,7 +124,7 @@ with tab_pred:
 
 # ------------------------------------------------------------------ evaluation
 with tab_eval:
-    m = load_json("metrics.json")
+    m = load_json("metrics_40e12p.json")
     if m is None:
         st.warning("artifacts/metrics.json not found. Run the notebook first.")
     else:
